@@ -10,6 +10,7 @@
       }:
       let
         cfg = config.hyprland.hyprsunset;
+        inline = lib.generators.mkLuaInline;
 
         toggleScript = pkgs.writeShellScript "hyprsunset-toggle" ''
           state_file="$XDG_RUNTIME_DIR/hyprsunset-on"
@@ -33,8 +34,15 @@
         config = {
           services.hyprsunset.enable = true;
 
-          wayland.windowManager.hyprland.settings.bindl = [
-            "SUPERSHIFT, n, exec, ${toggleScript}"
+          wayland.windowManager.hyprland.settings.bind = [
+            # Toggle warm filter (also on the lock screen)
+            {
+              _args = [
+                "SUPER + SHIFT + N"
+                (inline ''hl.dsp.exec_cmd("${toggleScript}")'')
+                { locked = true; }
+              ];
+            }
           ];
         };
       };
