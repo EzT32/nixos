@@ -16,7 +16,8 @@
     };
 
     includes = with den.aspects; [
-      hyprland-laptop-binds
+      hyprland-laptop
+
       blueman
       obsidian
       steam

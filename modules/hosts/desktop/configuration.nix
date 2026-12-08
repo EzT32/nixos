@@ -15,6 +15,7 @@
     };
 
     includes = with den.aspects; [
+      hyprland-desktop
       wooting
       steam
       lact
