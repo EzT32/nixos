@@ -10,7 +10,7 @@ in
       { pkgs, ... }:
       {
         environment.systemPackages = [ pkgs.brightnessctl ];
-        environment.sessionVariables.GDK_SCALE = scale;
+        environment.sessionVariables.GDK_SCALE = toString scale;
       };
 
     provides.to-users = {
