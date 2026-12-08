@@ -2,6 +2,7 @@
 { inputs, ... }:
 let
   inherit (inputs.self.lib.hypr) bind bindWith exec;
+  scale = 1.5;
 in
 {
   den.aspects.hyprland-laptop = {
@@ -9,7 +10,7 @@ in
       { pkgs, ... }:
       {
         environment.systemPackages = [ pkgs.brightnessctl ];
-        environment.sessionVariables.GDK_SCALE = "1.5";
+        environment.sessionVariables.GDK_SCALE = scale;
       };
 
     provides.to-users = {
@@ -41,7 +42,6 @@ in
               pkgs.jq
               pkgs.libnotify
             ];
-            # `hyprctl keyword` doesn't work with a Lua config, so this uses `hyprctl eval`.
             text = ''
               MAIN="eDP-1"
 
@@ -84,7 +84,7 @@ in
                 output = "eDP-1";
                 mode = "preferred";
                 position = "auto";
-                scale = 1.5;
+                scale = scale;
               }
             ];
 
