@@ -33,6 +33,8 @@
       imports = [
         (inputs.import-tree ./modules)
       ];
+      
+      flake.lib = import ./lib { inherit (inputs.nixpkgs) lib; };
 
       # Scopes pkgs to the current system, no architecture def needed.
       perSystem = { pkgs, ... }: {
