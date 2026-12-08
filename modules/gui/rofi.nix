@@ -7,7 +7,7 @@
 
         theme = "gruvbox-dark";
 
-        extraConfig = {
+        settings = {
           show-icons = true;
           icon-theme = "breeze";
           drun-display-format = "{name} {icon}";

@@ -35,6 +35,7 @@
 
           config = {
             home.pointerCursor = {
+              enable = true;
               name = config.cursor.theme;
               size = config.cursor.size;
               package = config.cursor.package;
