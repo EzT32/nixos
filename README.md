@@ -13,12 +13,12 @@ An attribute in the flake's outputs that `nixos-rebuild` knows to look at. When 
 # General structure
 ```
 .
+├── lib
 ├── modules
 │   ├── cli
 │   ├── dev
 │   ├── gui
 │   │   ├── hyprland
-│   │   │   └── keybindings
 │   │   └── waybar
 │   ├── hosts
 │   │   ├── desktop
