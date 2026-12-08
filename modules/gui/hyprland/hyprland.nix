@@ -4,6 +4,8 @@
   den.aspects.hyprland = {
     includes = [
       den.aspects.hyprland-binds
+      den.aspects.hyprland-media
+      den.aspects.hyprland-screenshot
       den.aspects.hyprpaper
       den.aspects.hyprsunset
     ];
