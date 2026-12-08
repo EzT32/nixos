@@ -11,7 +11,6 @@
     };
 
     homeManager = {
-      hyprland.hyprpaper.wallpaper = "yongqiang.jpg";
       cursor.size = 20;
     };
 

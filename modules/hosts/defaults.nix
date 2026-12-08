@@ -10,6 +10,7 @@
     homeManager = {
       home.stateVersion = "26.11";
       home.sessionVariables.EDITOR = "nvim";
+      hyprland.hyprpaper.wallpaper = "yongqiang.jpg";
     };
 
     includes = with den.aspects; [
