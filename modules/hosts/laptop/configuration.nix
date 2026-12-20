@@ -12,7 +12,7 @@
 
     homeManager = {
       cursor.size = 20;
-      hyprland.hyprpaper.wallpaper = "16_10/grid.png";
+      hyprland.hyprpaper.wallpaper = "16_10/hills.png";
     };
 
     includes = with den.aspects; [
