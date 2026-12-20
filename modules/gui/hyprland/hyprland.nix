@@ -68,6 +68,7 @@
             window_rule = [
               {
                 match.float = true;
+                match.xwayland = false;
                 center = true;
               }
             ];
