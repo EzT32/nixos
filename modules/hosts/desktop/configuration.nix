@@ -11,7 +11,7 @@
     };
 
     homeManager = {
-      hyprland.hyprpaper.wallpaper = "waves.png";
+      hyprland.hyprpaper.wallpaper = "16_9/waves.png";
     };
 
     includes = with den.aspects; [
