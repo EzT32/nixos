@@ -2,7 +2,7 @@
 { den, inputs, ... }:
 let
   inherit (inputs.self.lib.hypr) bindWith exec;
-  scale = 1.5;
+  scale = 1.46;
 in
 {
   den.aspects.hyprland-laptop = {
@@ -12,7 +12,6 @@ in
       { pkgs, ... }:
       {
         environment.systemPackages = [ pkgs.brightnessctl ];
-        environment.sessionVariables.GDK_SCALE = toString scale;
       };
 
     provides.to-users.homeManager =
